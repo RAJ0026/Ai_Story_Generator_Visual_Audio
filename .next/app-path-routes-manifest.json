@@ -1,0 +1,10 @@
+{
+  "/api/generate/route": "/api/generate",
+  "/_not-found/page": "/_not-found",
+  "/favicon.ico/route": "/favicon.ico",
+  "/login/page": "/login",
+  "/profile/page": "/profile",
+  "/signup/page": "/signup",
+  "/story/page": "/story",
+  "/page": "/"
+}

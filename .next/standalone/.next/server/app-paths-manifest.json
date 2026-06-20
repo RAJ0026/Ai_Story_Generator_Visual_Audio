@@ -1,0 +1,10 @@
+{
+  "/api/generate/route": "app/api/generate/route.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/login/page": "app/login/page.js",
+  "/profile/page": "app/profile/page.js",
+  "/signup/page": "app/signup/page.js",
+  "/story/page": "app/story/page.js",
+  "/page": "app/page.js"
+}
